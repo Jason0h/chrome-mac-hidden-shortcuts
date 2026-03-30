@@ -39,7 +39,7 @@ These are entirely undocumented and have no other keyboard-accessible path.
 
 | Shortcut | Action |
 |----------|--------|
-| `⌘ + Ctrl + C` | Add current tab to a group |
+| `⌘ + Ctrl + C` | Add new tab to a group |
 | `⌘ + Ctrl + P` | Create new tab group |
 | `⌘ + Ctrl + W` | Close current tab group |
 | `⌘ + Ctrl + X` | Focus next tab group |
